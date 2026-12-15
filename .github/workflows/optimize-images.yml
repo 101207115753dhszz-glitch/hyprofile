@@ -1,6 +1,10 @@
 name: Optimize portfolio images
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/optimize-images.py'
 permissions:
   contents: write
 jobs:

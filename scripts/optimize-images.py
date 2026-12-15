@@ -40,7 +40,7 @@ def preview(src):
             path = ROOT / src
             if path.suffix.lower() not in (".png", ".jpg", ".jpeg") or not path.is_file():
                 return src
-            target = OUT / path.with_suffix(".webp")
+            target = OUT / path.relative_to(ROOT).with_suffix(".webp")
             target.parent.mkdir(parents=True, exist_ok=True)
             original = path.read_bytes()
         with Image.open(BytesIO(original)) as im:
@@ -79,5 +79,8 @@ for page in pages:
     if new != old:
         page.write_text(new, encoding="utf-8")
 if report:
-    (OUT / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    report_path = OUT / "report.json"
+    previous = json.loads(report_path.read_text(encoding="utf-8")) if report_path.exists() else []
+    merged = {item["source"]: item for item in previous + report}
+    report_path.write_text(json.dumps(list(merged.values()), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"Generated {len(report)} previews; {sum(x['original_bytes'] for x in report):,} -> {sum(x['preview_bytes'] for x in report):,} bytes")
