@@ -1,0 +1,602 @@
+[
+  {
+    "source": "hero.jpg",
+    "preview": "hero.webp",
+    "original_bytes": 200861,
+    "preview_bytes": 84480
+  },
+  {
+    "source": "avatar.jpg",
+    "preview": "avatar.webp",
+    "original_bytes": 263989,
+    "preview_bytes": 123936
+  },
+  {
+    "source": "work1.jpg",
+    "preview": "work1.webp",
+    "original_bytes": 117714,
+    "preview_bytes": 42430
+  },
+  {
+    "source": "work2.jpg",
+    "preview": "work2.webp",
+    "original_bytes": 106461,
+    "preview_bytes": 41174
+  },
+  {
+    "source": "work4.jpg",
+    "preview": "work4.webp",
+    "original_bytes": 41644,
+    "preview_bytes": 41608
+  },
+  {
+    "source": "work5.jpg",
+    "preview": "work5.webp",
+    "original_bytes": 88055,
+    "preview_bytes": 34524
+  },
+  {
+    "source": "work6.jpg",
+    "preview": "work6.webp",
+    "original_bytes": 97697,
+    "preview_bytes": 40680
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=19iiLPJFWXvuxt6KO44pHiUhSzEjXDY9W&sz=w700",
+    "preview": "optimized/calendar-19iiLPJFWXvuxt6KO44pHiUhSzEjXDY9W.webp",
+    "original_bytes": 1178960,
+    "preview_bytes": 163368
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1XY90uo0tW4hLEGfovLsAa4tiNz6_MIOH&sz=w700",
+    "preview": "optimized/calendar-1XY90uo0tW4hLEGfovLsAa4tiNz6_MIOH.webp",
+    "original_bytes": 1150718,
+    "preview_bytes": 150174
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1YTe7WSnsnhux9LhsSQB12RYDiGtSj0Hz&sz=w700",
+    "preview": "optimized/calendar-1YTe7WSnsnhux9LhsSQB12RYDiGtSj0Hz.webp",
+    "original_bytes": 1140150,
+    "preview_bytes": 135540
+  },
+  {
+    "source": "work1-1.png",
+    "preview": "work1-1.webp",
+    "original_bytes": 184745,
+    "preview_bytes": 42180
+  },
+  {
+    "source": "work1-2.png",
+    "preview": "work1-2.webp",
+    "original_bytes": 239707,
+    "preview_bytes": 56164
+  },
+  {
+    "source": "work1-3.png",
+    "preview": "work1-3.webp",
+    "original_bytes": 275345,
+    "preview_bytes": 58210
+  },
+  {
+    "source": "work1-4.png",
+    "preview": "work1-4.webp",
+    "original_bytes": 52252,
+    "preview_bytes": 50070
+  },
+  {
+    "source": "work1-5.png",
+    "preview": "work1-5.webp",
+    "original_bytes": 58294,
+    "preview_bytes": 41686
+  },
+  {
+    "source": "work2-1.png",
+    "preview": "work2-1.webp",
+    "original_bytes": 221144,
+    "preview_bytes": 185050
+  },
+  {
+    "source": "work2-2.png",
+    "preview": "work2-2.webp",
+    "original_bytes": 65728,
+    "preview_bytes": 8342
+  },
+  {
+    "source": "work2-3.png",
+    "preview": "work2-3.webp",
+    "original_bytes": 269772,
+    "preview_bytes": 46698
+  },
+  {
+    "source": "work2-4.png",
+    "preview": "work2-4.webp",
+    "original_bytes": 265622,
+    "preview_bytes": 53638
+  },
+  {
+    "source": "work2-5.png",
+    "preview": "work2-5.webp",
+    "original_bytes": 274796,
+    "preview_bytes": 58848
+  },
+  {
+    "source": "work2-6.png",
+    "preview": "work2-6.webp",
+    "original_bytes": 237769,
+    "preview_bytes": 52644
+  },
+  {
+    "source": "work2-7.png",
+    "preview": "work2-7.webp",
+    "original_bytes": 236425,
+    "preview_bytes": 45654
+  },
+  {
+    "source": "work2-8.png",
+    "preview": "work2-8.webp",
+    "original_bytes": 193088,
+    "preview_bytes": 159000
+  },
+  {
+    "source": "work2-9.png",
+    "preview": "work2-9.webp",
+    "original_bytes": 51676,
+    "preview_bytes": 7446
+  },
+  {
+    "source": "work2-10.png",
+    "preview": "work2-10.webp",
+    "original_bytes": 51732,
+    "preview_bytes": 28268
+  },
+  {
+    "source": "work2-11.png",
+    "preview": "work2-11.webp",
+    "original_bytes": 82523,
+    "preview_bytes": 43154
+  },
+  {
+    "source": "work2-12.png",
+    "preview": "work2-12.webp",
+    "original_bytes": 57591,
+    "preview_bytes": 28948
+  },
+  {
+    "source": "work2-13.png",
+    "preview": "work2-13.webp",
+    "original_bytes": 648436,
+    "preview_bytes": 74266
+  },
+  {
+    "source": "work2-14.png",
+    "preview": "work2-14.webp",
+    "original_bytes": 84601,
+    "preview_bytes": 10470
+  },
+  {
+    "source": "work2-15.png",
+    "preview": "work2-15.webp",
+    "original_bytes": 95278,
+    "preview_bytes": 48034
+  },
+  {
+    "source": "work2-16.png",
+    "preview": "work2-16.webp",
+    "original_bytes": 99875,
+    "preview_bytes": 52472
+  },
+  {
+    "source": "work2-17.png",
+    "preview": "work2-17.webp",
+    "original_bytes": 88367,
+    "preview_bytes": 45564
+  },
+  {
+    "source": "work3-1.png",
+    "preview": "work3-1.webp",
+    "original_bytes": 694627,
+    "preview_bytes": 43182
+  },
+  {
+    "source": "work3-3.png",
+    "preview": "work3-3.webp",
+    "original_bytes": 488735,
+    "preview_bytes": 55474
+  },
+  {
+    "source": "work3-4.png",
+    "preview": "work3-4.webp",
+    "original_bytes": 557258,
+    "preview_bytes": 66610
+  },
+  {
+    "source": "work3-5.png",
+    "preview": "work3-5.webp",
+    "original_bytes": 529601,
+    "preview_bytes": 77244
+  },
+  {
+    "source": "work3-6.png",
+    "preview": "work3-6.webp",
+    "original_bytes": 611765,
+    "preview_bytes": 63682
+  },
+  {
+    "source": "work3-7.png",
+    "preview": "work3-7.webp",
+    "original_bytes": 594572,
+    "preview_bytes": 96256
+  },
+  {
+    "source": "work4-1.png",
+    "preview": "work4-1.webp",
+    "original_bytes": 351559,
+    "preview_bytes": 284606
+  },
+  {
+    "source": "work4-2.png",
+    "preview": "work4-2.webp",
+    "original_bytes": 192300,
+    "preview_bytes": 174048
+  },
+  {
+    "source": "work4-3.png",
+    "preview": "work4-3.webp",
+    "original_bytes": 2426717,
+    "preview_bytes": 317326
+  },
+  {
+    "source": "work4-4.png",
+    "preview": "work4-4.webp",
+    "original_bytes": 2099847,
+    "preview_bytes": 281212
+  },
+  {
+    "source": "work4-5.png",
+    "preview": "work4-5.webp",
+    "original_bytes": 2890901,
+    "preview_bytes": 669398
+  },
+  {
+    "source": "work4-6.png",
+    "preview": "work4-6.webp",
+    "original_bytes": 2277388,
+    "preview_bytes": 251542
+  },
+  {
+    "source": "work4-7.png",
+    "preview": "work4-7.webp",
+    "original_bytes": 1764589,
+    "preview_bytes": 154122
+  },
+  {
+    "source": "work4-8.png",
+    "preview": "work4-8.webp",
+    "original_bytes": 1610440,
+    "preview_bytes": 101362
+  },
+  {
+    "source": "work5-1.png",
+    "preview": "work5-1.webp",
+    "original_bytes": 718452,
+    "preview_bytes": 100144
+  },
+  {
+    "source": "work5-2.png",
+    "preview": "work5-2.webp",
+    "original_bytes": 2850905,
+    "preview_bytes": 436106
+  },
+  {
+    "source": "work5-3.png",
+    "preview": "work5-3.webp",
+    "original_bytes": 94757,
+    "preview_bytes": 56892
+  },
+  {
+    "source": "work5-4.png",
+    "preview": "work5-4.webp",
+    "original_bytes": 2182089,
+    "preview_bytes": 255324
+  },
+  {
+    "source": "work5-5.png",
+    "preview": "work5-5.webp",
+    "original_bytes": 2850905,
+    "preview_bytes": 436106
+  },
+  {
+    "source": "work5-6.png",
+    "preview": "work5-6.webp",
+    "original_bytes": 2182089,
+    "preview_bytes": 255324
+  },
+  {
+    "source": "work6-4.png",
+    "preview": "work6-4.webp",
+    "original_bytes": 793725,
+    "preview_bytes": 31572
+  },
+  {
+    "source": "work6-5.png",
+    "preview": "work6-5.webp",
+    "original_bytes": 992045,
+    "preview_bytes": 58398
+  },
+  {
+    "source": "work6-6.png",
+    "preview": "work6-6.webp",
+    "original_bytes": 923422,
+    "preview_bytes": 52984
+  },
+  {
+    "source": "work6-7.png",
+    "preview": "work6-7.webp",
+    "original_bytes": 625024,
+    "preview_bytes": 38056
+  },
+  {
+    "source": "work6-8.png",
+    "preview": "work6-8.webp",
+    "original_bytes": 812264,
+    "preview_bytes": 59198
+  },
+  {
+    "source": "work6-9.png",
+    "preview": "work6-9.webp",
+    "original_bytes": 597666,
+    "preview_bytes": 32362
+  },
+  {
+    "source": "work6-10.png",
+    "preview": "work6-10.webp",
+    "original_bytes": 1170332,
+    "preview_bytes": 108884
+  },
+  {
+    "source": "work6-1.png",
+    "preview": "work6-1.webp",
+    "original_bytes": 76453,
+    "preview_bytes": 14092
+  },
+  {
+    "source": "work6-2.png",
+    "preview": "work6-2.webp",
+    "original_bytes": 63599,
+    "preview_bytes": 12406
+  },
+  {
+    "source": "work6-3.png",
+    "preview": "work6-3.webp",
+    "original_bytes": 81586,
+    "preview_bytes": 14690
+  },
+  {
+    "source": "work6-11.png",
+    "preview": "work6-11.webp",
+    "original_bytes": 1395071,
+    "preview_bytes": 82680
+  },
+  {
+    "source": "work6-12.png",
+    "preview": "work6-12.webp",
+    "original_bytes": 663645,
+    "preview_bytes": 30514
+  },
+  {
+    "source": "work6-13.png",
+    "preview": "work6-13.webp",
+    "original_bytes": 323965,
+    "preview_bytes": 24204
+  },
+  {
+    "source": "work7-3.png",
+    "preview": "work7-3.webp",
+    "original_bytes": 1673602,
+    "preview_bytes": 196556
+  },
+  {
+    "source": "work7-4.png",
+    "preview": "work7-4.webp",
+    "original_bytes": 1614959,
+    "preview_bytes": 205764
+  },
+  {
+    "source": "work7-1.png",
+    "preview": "work7-1.webp",
+    "original_bytes": 803197,
+    "preview_bytes": 146978
+  },
+  {
+    "source": "work7-2.png",
+    "preview": "work7-2.webp",
+    "original_bytes": 927067,
+    "preview_bytes": 153696
+  },
+  {
+    "source": "work7-5.png",
+    "preview": "work7-5.webp",
+    "original_bytes": 1440404,
+    "preview_bytes": 160414
+  },
+  {
+    "source": "work8-1.png",
+    "preview": "work8-1.webp",
+    "original_bytes": 424443,
+    "preview_bytes": 28880
+  },
+  {
+    "source": "work8-2.png",
+    "preview": "work8-2.webp",
+    "original_bytes": 1473243,
+    "preview_bytes": 111504
+  },
+  {
+    "source": "work8-3.png",
+    "preview": "work8-3.webp",
+    "original_bytes": 1508703,
+    "preview_bytes": 133954
+  },
+  {
+    "source": "work8-4.png",
+    "preview": "work8-4.webp",
+    "original_bytes": 402922,
+    "preview_bytes": 72750
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1h0KllprCezVnYZ9sjUUYU7C_awVJa8--&sz=w700",
+    "preview": "optimized/calendar-1h0KllprCezVnYZ9sjUUYU7C_awVJa8--.webp",
+    "original_bytes": 1328618,
+    "preview_bytes": 198706
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1N3pCjgjvL5kl7h9I3Hux61P11Fooh0xT&sz=w700",
+    "preview": "optimized/calendar-1N3pCjgjvL5kl7h9I3Hux61P11Fooh0xT.webp",
+    "original_bytes": 1273627,
+    "preview_bytes": 175226
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1iGsg1JBkNJOyO7goCqb1vimUvibcm9bs&sz=w700",
+    "preview": "optimized/calendar-1iGsg1JBkNJOyO7goCqb1vimUvibcm9bs.webp",
+    "original_bytes": 1247640,
+    "preview_bytes": 165034
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1cF-9xq4TvTunzDxcT4irOl24IpciwFL-&sz=w700",
+    "preview": "optimized/calendar-1cF-9xq4TvTunzDxcT4irOl24IpciwFL-.webp",
+    "original_bytes": 863377,
+    "preview_bytes": 68866
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1lA4oWUJT1jE9kTEn_2HRMbP3H4S8RXlR&sz=w700",
+    "preview": "optimized/calendar-1lA4oWUJT1jE9kTEn_2HRMbP3H4S8RXlR.webp",
+    "original_bytes": 899023,
+    "preview_bytes": 68894
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1U3czWO8gUoDBhIGqERwiV0OJ1UMC8vUu&sz=w700",
+    "preview": "optimized/calendar-1U3czWO8gUoDBhIGqERwiV0OJ1UMC8vUu.webp",
+    "original_bytes": 849865,
+    "preview_bytes": 66938
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1KwCnzJH1szyy-izqq6oqhm2ObVn39khp&sz=w700",
+    "preview": "optimized/calendar-1KwCnzJH1szyy-izqq6oqhm2ObVn39khp.webp",
+    "original_bytes": 888875,
+    "preview_bytes": 66828
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=177YF6M-zCxonN7VnqGBYiDQ-l9UP25-c&sz=w700",
+    "preview": "optimized/calendar-177YF6M-zCxonN7VnqGBYiDQ-l9UP25-c.webp",
+    "original_bytes": 905379,
+    "preview_bytes": 85072
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1fCAcl8J7Va7Wp2jIJ4DVG6Ni7MOl4t5V&sz=w700",
+    "preview": "optimized/calendar-1fCAcl8J7Va7Wp2jIJ4DVG6Ni7MOl4t5V.webp",
+    "original_bytes": 1013341,
+    "preview_bytes": 117000
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1-Eq_d55q6M3OIJmft0yk9_bSGaVBJZsR&sz=w700",
+    "preview": "optimized/calendar-1-Eq_d55q6M3OIJmft0yk9_bSGaVBJZsR.webp",
+    "original_bytes": 930979,
+    "preview_bytes": 96724
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=11iXJ5XcHl-qwSWDyBfmAc1-KN1iqtCxf&sz=w700",
+    "preview": "optimized/calendar-11iXJ5XcHl-qwSWDyBfmAc1-KN1iqtCxf.webp",
+    "original_bytes": 1085539,
+    "preview_bytes": 137012
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=18c_2fzV2fItENx2aO5QhtxAonQtcsFGs&sz=w700",
+    "preview": "optimized/calendar-18c_2fzV2fItENx2aO5QhtxAonQtcsFGs.webp",
+    "original_bytes": 820256,
+    "preview_bytes": 61190
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1Kft3iReQ7szGDlNknrBEp7E2ZWraOmo5&sz=w700",
+    "preview": "optimized/calendar-1Kft3iReQ7szGDlNknrBEp7E2ZWraOmo5.webp",
+    "original_bytes": 847082,
+    "preview_bytes": 60154
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1Sx4tQ1J8eRha1zQhFbM4_Zh2636oEPFA&sz=w700",
+    "preview": "optimized/calendar-1Sx4tQ1J8eRha1zQhFbM4_Zh2636oEPFA.webp",
+    "original_bytes": 930249,
+    "preview_bytes": 95090
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1AuCnd3ZolIt87mdslLTEiHO3y8Dy2jjb&sz=w700",
+    "preview": "optimized/calendar-1AuCnd3ZolIt87mdslLTEiHO3y8Dy2jjb.webp",
+    "original_bytes": 1056785,
+    "preview_bytes": 131084
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1x5KiEWSVENqTsPqR7fS8W5IgZmAY7vKh&sz=w700",
+    "preview": "optimized/calendar-1x5KiEWSVENqTsPqR7fS8W5IgZmAY7vKh.webp",
+    "original_bytes": 897446,
+    "preview_bytes": 78876
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1R1KvKbkwkSaTiizHJjkMX3CbZe_8Bzn2&sz=w700",
+    "preview": "optimized/calendar-1R1KvKbkwkSaTiizHJjkMX3CbZe_8Bzn2.webp",
+    "original_bytes": 996083,
+    "preview_bytes": 92768
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1G4sMuhTNPBf80GouuO_DzZZkkbKrfuzW&sz=w700",
+    "preview": "optimized/calendar-1G4sMuhTNPBf80GouuO_DzZZkkbKrfuzW.webp",
+    "original_bytes": 905539,
+    "preview_bytes": 86528
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1NSqvEdjzHY_lZtud3otMNPrNfu-dAScO&sz=w700",
+    "preview": "optimized/calendar-1NSqvEdjzHY_lZtud3otMNPrNfu-dAScO.webp",
+    "original_bytes": 1029192,
+    "preview_bytes": 114032
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1_1P_0ODWT7UsKHsiGbf8Ms3yPI8E8N2r&sz=w700",
+    "preview": "optimized/calendar-1_1P_0ODWT7UsKHsiGbf8Ms3yPI8E8N2r.webp",
+    "original_bytes": 911398,
+    "preview_bytes": 83632
+  },
+  {
+    "source": "https://drive.google.com/thumbnail?id=1IW2jK0A6gcKgsntyqpo-4MOWeiEGQasi&sz=w700",
+    "preview": "optimized/calendar-1IW2jK0A6gcKgsntyqpo-4MOWeiEGQasi.webp",
+    "original_bytes": 995912,
+    "preview_bytes": 90244
+  },
+  {
+    "source": "work9-1.png",
+    "preview": "work9-1.webp",
+    "original_bytes": 488551,
+    "preview_bytes": 74996
+  },
+  {
+    "source": "work9-2.png",
+    "preview": "work9-2.webp",
+    "original_bytes": 486288,
+    "preview_bytes": 75218
+  },
+  {
+    "source": "work9-3.png",
+    "preview": "work9-3.webp",
+    "original_bytes": 481089,
+    "preview_bytes": 64228
+  },
+  {
+    "source": "work9-4.png",
+    "preview": "work9-4.webp",
+    "original_bytes": 629438,
+    "preview_bytes": 87886
+  },
+  {
+    "source": "work9-5.png",
+    "preview": "work9-5.webp",
+    "original_bytes": 608799,
+    "preview_bytes": 93772
+  }
+]
