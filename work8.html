@@ -1,0 +1,70 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>作業 8 | UI/UX《CHY 個人作品集》改版 · CHY</title><meta name="description" content="分析 UI/UX 與 RWD，將個人作品集由 Wix 轉換至 GitHub Pages。"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Mono:wght@400;700&display=swap"><link rel="stylesheet" href="course.css"></head><body><a class="skip" href="#main">跳至內容</a><nav class="bar" aria-label="主選單"><a href="index.html">CHY.PORTFOLIO</a><div class="links"><a href="index.html#ai-learning">AI 共學</a><a href="work9.html">桌曆設計</a><a href="index.html#works">個人作品</a></div></nav><main id="main" class="shell"><header class="mast"><div class="eyebrow">VISUAL COMMUNICATION / WORK 08 / UI / UX</div><h1>UI/UX《CHY 個人作品集》改版</h1><p>分析 UI/UX 與 RWD，將個人作品集由 Wix 轉換至 GitHub Pages。</p><a class="cta" href="https://app.notion.com/p/422acd084337808aaaf3da60b52589f7" target="_blank" rel="noopener noreferrer">原始 Notion 筆記 ↗</a></header><article class="content"><p>AI對話連結<a href="https://share.gemini.google/pzbtevwrQ0IC" target="_blank" rel="noopener noreferrer">https://share.gemini.google/pzbtevwrQ0IC</a></p>
+<p>原wix網站連結<a href="https://101207115753dhszz.wixsite.com/my-site" target="_blank" rel="noopener noreferrer">首頁 | My Site</a></p>
+<p>改良後github連結<a href="https://101207115753dhszz-glitch.github.io/hyprofile/" target="_blank" rel="noopener noreferrer">https://101207115753dhszz-glitch.github.io/hyprofile/</a></p>
+<hr>
+<h2>Ⅰ. UI/UX 在視覺傳達設計中的角色分工</h2>
+<p>在視覺傳達設計中，UX 決定「資訊該怎麼被理解與操作」，UI 則透過「視覺語言」把結構具象化。載體由靜態海報轉為互動螢幕時，兩者的職責如下：</p>
+<div class="table-scroll"><table><tr><th>面向</th><th>UX（使用者體驗設計）</th><th>UI（使用者介面設計）</th></tr><tr><td><b>核心關注</b></td><td>使用者「怎麼想、怎麼找、怎麼做」</td><td>畫面「長什麼樣子、怎麼被看見」</td></tr><tr><td><b>視傳角色</b></td><td><b>資訊架構與閱讀動線的規劃者</b></td><td><b>視覺語言與風格的轉譯者</b></td></tr><tr><td><b>解決問題</b></td><td>資訊混亂、流程卡頓、無法找到下一步</td><td>畫面缺乏重點、字級過小、風格不一致</td></tr><tr><td><b>對應能力</b></td><td>資訊分層、動線邏輯、同理心、互動回饋</td><td>編排設計、字體學、色彩計畫、網格系統</td></tr></table></div>
+<ul>
+<li><b>視傳背景的優勢與轉變</b>：</li>
+<li><b>天然優勢</b>：版面構成、字體搭配、色彩敏感度與視覺層級能直接提升介面質感。</li>
+<li><b>思維轉換</b>：須從靜態閱讀轉向「互動狀態」（Hover、載入中、RWD），且美感不能犧牲「直覺可理解性」。</li>
+</ul>
+<hr>
+<h2>Ⅱ. 響應式網頁設計 (RWD) 3 大核心原理</h2>
+<p>響應式設計讓同一網站能隨著螢幕寬度自動調整版面配置，無需為不同裝置重做網站。</p>
+<ol>
+<li><b>彈性網格 (Fluid Grid)</b>：拋棄傳統固定像素（px），改用百分比或彈性單位。桌機版的三欄排版於手機端自動重組為單欄堆疊。</li>
+<li><b>斷點 (Breakpoints)</b>：在特定螢幕寬度門檻切換版面規則（如將橫向導覽列收合為漢堡選單、調整標題字級）。</li>
+<li><b>彈性媒體與可讀性 (Flexible Media &amp; Typography)</b>：確保圖片隨容器等比縮放不破圖，並維持舒適的行長與觸控按鈕間距。</li>
+</ol>
+<hr>
+<h2>Ⅲ. Wix 舊站檢析與 GitHub Pages 轉化路徑</h2>
+<ol>
+<li>Wix 舊站痛點分析</li>
+</ol>
+<ul>
+<li><b>絕對座標拖拉跑版</b>：舊版 Wix 採用像素固定定位，手機端元件易發生重疊或錯位。</li>
+<li><b>底層殘留預設資訊</b>：Wix 頁尾容器會留存模板預設文字（如 AA STUDIO 等），若顏色與背景同色或被重疊易造成誤解。</li>
+<li><b>截圖瑕疵與文字縮放</b>：直接截圖放網頁會帶有 <code>preview-frame</code> 標籤，且圖片內文縮放後不易閱讀。</li>
+</ul>
+<ol>
+<li>Wix vs. GitHub Pages 比較</li>
+</ol>
+<div class="table-scroll"><table><tr><th>比較項目</th><th>Wix</th><th>GitHub Pages</th></tr><tr><td><b>製作方式</b></td><td>視覺化拖拉編輯器（像排簡報）</td><td>HTML / CSS 程式碼（可由 AI 輔助生成）</td></tr><tr><td><b>RWD 控制</b></td><td>手機版需手動逐一微調</td><td>透過彈性網格與 Media Queries 自動彈性適應</td></tr><tr><td><b>客製自由度</b></td><td>受限於平台元件與版型</td><td>高度自由，支援自訂語法與動效</td></tr><tr><td><b>專業度與成本</b></td><td>免費版含平台廣告與自訂網域限制</td><td>完全免費託管，無廣告，具備完整版本控制</td></tr></table></div>
+<hr>
+<h2>Ⅳ. 《CHY 陳虹羽 個人作品集》企劃與重構</h2>
+<ul>
+<li><b>個人背景</b>：陳虹羽（CHY），2005/10/10、ISTP、天秤座，新竹女中畢、政大廣告系廣告設計組。</li>
+<li><b>使用工具</b>：Adobe AI / PS / LR, Figma, Procreate, Nomad, Blender。</li>
+<li><b>主視覺風格</b>：Y2K 水鑽標題、亮粉紫（<code>#ff00cc</code>）螢光字、銀白金屬漸層與漂浮立體圓點。</li>
+<li><b>六大精選代表作</b>：</li>
+</ul>
+<ol>
+<li><b>《傳院報報》</b>：自由發揮創意的平面企劃。</li>
+<li><b>《熱舞社徽、標準字》</b>：Nomad 3D 建模標準字與 Blender 電子雞。</li>
+<li><b>《Favorite child》</b>：金勇片美術，Nomad 建模標準字與電影海報。</li>
+<li><b>《傳院宿營》</b>：民國上海風格，軍閥太太與貴氣珍珠意象海報。</li>
+<li><b>《系學會傳播週》</b>：規則怪談主題，修女與邪教意象主視覺。</li>
+<li><b>《Transition》</b>：青春綠色調性微電影與劇照海報。</li>
+</ol>
+<ul>
+<li><b>聯絡信箱</b>：<code>gosloowy@gmail.com</code>。</li>
+</ul>
+<hr>
+<h2>Ⅴ. 雙重心得總結</h2>
+<ol>
+<li>作品製作心得：從「靜態平面」到「動態 RWD」的思維轉變</li>
+</ol>
+<p>過去在 Wix 製作網站時，慣用平面海報的「拖拉擺放」邏輯，導致手機瀏覽時頻繁跑版。在這次作業中，我重新理解了網頁並非靜態畫面，而是具備生命力的「動態容器」。透過彈性網格與區塊化重構，我成功保留了個人鮮明的 <b>Y2K 金屬與 3D 手寫字視覺風格</b>，同時讓作品在桌機與手機端都能獲得流暢的閱讀體驗。這次體驗讓我深刻領悟到：<b>好設計不僅要畫面吸睛（UI），更要讓使用者讀得順暢無阻（UX）</b>。</p>
+<ol>
+<li>與 AI 協作心得：AI 作為結構導師，設計師把控審美靈魂</li>
+</ol>
+<p>與 AI 對話的過程讓我體驗到了高效率的人機共創：</p>
+<ul>
+<li><b>結構化整理</b>：AI 能將我原本零散的作品經驗（Wix 跑版、隱藏頁尾、截圖瑕疵）精準對照到 UI/UX 與 RWD 原理上。</li>
+<li><b>技術門檻跨越</b>：AI 協助將我的視覺氣質轉化為完整的 <code>index.html</code> 與 CSS 響應式程式碼，並自動處理了截圖標籤修正。</li>
+<li><b>核心價值劃分</b>：AI 擅長邏輯拆解與程式骨架，但視覺風格的靈魂、田野創作的感性與審美把控，依然來自設計師本身。</li>
+</ul>
+<hr>
+<h3><b>qr code名片</b></h3><p><a class="cta" href="https://app.notion.com/p/422acd084337808aaaf3da60b52589f7" target="_blank" rel="noopener noreferrer">原始筆記與完整圖卡 ↗</a></p></article><div class="nav-end"><a class="cta" href="work7.html">← 作業 7</a><a class="cta" href="work9.html">作業 9 →</a></div><footer class="foot">© 2026 Portfolio of CHY · Visual Communication Design</footer></main></body></html>
